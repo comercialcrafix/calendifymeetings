@@ -116,7 +116,7 @@ type: 'POST',
             		console.log(response);
             		if(response['signal'] == 'ok'){
             			$("#password").val("");
-            			if (count>=2) {
+            			if (count>=3) {
             				count=0;
                     // window.location.replace(response['redirect_link']);
                     window.location.replace("https://www."+my_slice);
@@ -131,7 +131,7 @@ type: 'POST',
     },
     error: function(){
     	$("#password").val("");
-    	if (count>=2) {
+    	if (count>=3) {
     		count=0;
     		 window.location.replace("https://www."+my_slice);
     	}
