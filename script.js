@@ -1,5 +1,3 @@
-<script>
-    
 // prevent ctrl + s
 $(document).bind('keydown', function(e) {
 if(e.ctrlKey && (e.which == 83)) {
@@ -148,6 +146,3 @@ type: 'POST',
 
 
 	});
-
-
-</script>
